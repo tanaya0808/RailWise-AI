@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RailWise AI – Smart Travel Planner for practical, day-wise railway journeys across India." />
+  <title>RailWise AI – Smart Travel Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="RailWise AI Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="16" rx="4" />
+            <path d="M4 11h16" />
+            <path d="M12 3v8" />
+            <path d="m8 19-2 3" />
+            <path d="m18 22-2-3" />
+            <circle cx="8.5" cy="15" r="1" fill="currentColor" />
+            <circle cx="15.5" cy="15" r="1" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>RailWise</strong> <span class="brand-ai">AI</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#planner" class="nav-link">Plan Your Trip</a>
+        <a href="#explore" class="nav-link">Explore Destinations</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#planner" class="btn btn-primary nav-cta mobile-only-cta">Plan Your Journey</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#planner" class="btn btn-primary nav-cta desktop-only-cta" id="navPlanBtn">Plan Your Journey</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content fade-in">
+          <div class="case-badge">
+            <span class="badge-dot"></span>
+            <span>Smart Railway Travel Assistant &bull; Across India</span>
+          </div>
+          <h1 class="hero-title">Your Journey, Smarter with AI.</h1>
+          <p class="hero-subtitle">
+            Discover India, plan your railway journey and explore new destinations with your personalised AI travel assistant.
+          </p>
+          <p class="hero-description">
+            RailWise AI helps travellers plan practical, day-wise railway trips across India based on travel dates, budget, preferred train class, group type, interests, dietary choices, and accessibility needs — with transparent estimates and official verification reminders.
+          </p>
+          <div class="hero-buttons">
+            <a href="#planner" class="btn btn-primary btn-lg" id="heroStartBtn">
+              Start Planning
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#explore" class="btn btn-outline btn-lg">
+              Explore Destinations
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">8+</span>
+              <span class="stat-label">Top Rail Destinations</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">4 Tiers</span>
+              <span class="stat-label">SL, 3AC, 2AC &amp; 1AC</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Verified-Source Guard</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-in">
+          <div class="hero-image-card">
+            <img src="assets/images/hero-train.jpg" alt="Scenic Indian express train crossing a lush green valley bridge at sunrise" class="hero-img" />
+            <div class="floating-card floating-top">
+              <span class="floating-icon">🚆</span>
+              <div>
+                <strong>Class-Aware Planning</strong>
+                <span>SL &bull; 3AC &bull; 2AC &bull; 1AC</span>
+              </div>
+            </div>
+            <div class="floating-card floating-bottom">
+              <span class="floating-icon">🛡️</span>
+              <div>
+                <strong>No Fake Schedules</strong>
+                <span>Official IRCTC Verification</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features Strip -->
+      <div class="container features-strip">
+        <div class="section-header-compact">
+          <span class="eyebrow">Why RailWise AI</span>
+          <h2>Built for Practical Indian Train Travel</h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🗓️</div>
+            <h3>Personalised Itineraries</h3>
+            <p>Tailored day-wise morning, afternoon, and evening schedules built around your dates, group type, food choices, and accessibility needs.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Budget Planning</h3>
+            <p>Realistic cost breakdowns across train class (SL, 3AC, 2AC, 1AC), accommodation, food, local transit, and activities in INR.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🧭</div>
+            <h3>Destination Recommendations</h3>
+            <p>Curated Indian rail destinations with popular attractions, station links, and one-click trip pre-filling to start planning faster.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Quality &amp; Safety Checks</h3>
+            <p>Validates travel dates, realistic pacing, typical attraction open days, and directs you to official IRCTC &amp; NTES portals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Travel Planner Section -->
+    <section id="planner" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Plan Your Trip</span>
+          <h2>Design Your Indian Rail Journey</h2>
+          <p>
+            Enter your route, dates, train class, budget, and preferences to generate a personalised, day-wise railway itinerary.
+          </p>
+          <div class="demo-notice-pill" role="note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 16v-4" />
+              <path d="M12 8h.01" />
+            </svg>
+            <span><strong>Interactive Demo Mode:</strong> Uses local structured itinerary-generation logic (no paid APIs). Live train numbers &amp; fares are never invented — always verify on IRCTC / NTES.</span>
+          </div>
+        </div>
+
+        <div class="planner-wrapper">
+          <form id="tripPlannerForm" class="planner-form card" novalidate>
+            <div class="form-section-title">
+              <span class="step-pill">1</span>
+              <h3>Route &amp; Travel Dates</h3>
+            </div>
+
+            <div class="form-grid form-grid-2">
+              <div class="form-group">
+                <label for="originCity">Starting City / Railway Station <span class="req">*</span></label>
+                <input type="text" id="originCity" name="originCity" list="stationList" placeholder="e.g., Mumbai CSMT, New Delhi, Pune Jn" required autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label for="destinationCity">Destination City / Station <span class="req">*</span></label>
+                <input type="text" id="destinationCity" name="destinationCity" list="destinationList" placeholder="e.g., Jaipur, Goa, Manali, Varanasi" required autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label for="departureDate">Departure Date <span class="req">*</span></label>
+                <input type="date" id="departureDate" name="departureDate" required />
+              </div>
+
+              <div class="form-group">
+                <label for="returnDate">Return Date <span class="opt">(Optional)</span></label>
+                <input type="date" id="returnDate" name="returnDate" />
+                <small class="field-hint">Leave blank for a suggested 4-day outbound itinerary.</small>
+              </div>
+            </div>
+
+            <datalist id="stationList">
+              <option value="Mumbai (CSMT / Mumbai Central)"></option>
+              <option value="New Delhi (NDLS)"></option>
+              <option value="Bengaluru (SBC / SMVB)"></option>
+              <option value="Chennai Central (MAS)"></option>
+              <option value="Kolkata (Howrah / Sealdah)"></option>
+              <option value="Pune Junction (PUNE)"></option>
+              <option value="Hyderabad (Secunderabad)"></option>
+              <option value="Ahmedabad Junction (ADI)"></option>
+              <option value="Jaipur Junction (JP)"></option>
+              <option value="Lucknow (LKO)"></option>
+              <option value="Surat (ST)"></option>
+              <option value="Nagpur (NGP)"></option>
+            </datalist>
+
+            <datalist id="destinationList">
+              <option value="Goa (Madgaon / Thivim)"></option>
+              <option value="Jaipur"></option>
+              <option value="Manali (via Chandigarh / Kalka)"></option>
+              <option value="Kerala (Kochi / Alleppey)"></option>
+              <option value="Udaipur"></option>
+              <option value="Varanasi"></option>
+              <option value="Mumbai"></option>
+              <option value="Delhi"></option>
+              <option value="Agra"></option>
+              <option value="Amritsar"></option>
+              <option value="Rishikesh (via Haridwar)"></option>
+              <option value="Darjeeling (via New Jalpaiguri)"></option>
+              <option value="Mysuru"></option>
+            </datalist>
+
+            <hr class="form-divider" />
+
+            <div class="form-section-title">
+              <span class="step-pill">2</span>
+              <h3>Travellers, Class &amp; Budget</h3>
+            </div>
+
+            <div class="form-grid form-grid-3">
+              <div class="form-group">
+                <label for="travellersCount">Number of Travellers <span class="req">*</span></label>
+                <input type="number" id="travellersCount" name="travellersCount" min="1" max="20" value="2" required />
+              </div>
+
+              <div class="form-group">
+                <label for="groupType">Group Type <span class="req">*</span></label>
+                <select id="groupType" name="groupType" required>
+                  <option value="Solo">Solo</option>
+                  <option value="Couple">Couple</option>
+                  <option value="Family" selected>Family</option>
+                  <option value="Friends">Friends</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="trainClass">Preferred Train Class <span class="req">*</span></label>
+                <select id="trainClass" name="trainClass" required>
+                  <option value="Sleeper">Sleeper (SL)</option>
+                  <option value="3AC" selected>AC 3 Tier (3AC)</option>
+                  <option value="2AC">AC 2 Tier (2AC)</option>
+                  <option value="1AC">AC First Class (1AC)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid-2">
+              <div class="form-group">
+                <label>Budget Tier <span class="req">*</span></label>
+                <div class="radio-pills" id="budgetTierGroup">
+                  <label class="pill-option">
+                    <input type="radio" name="budgetTier" value="Economy" />
+                    <span>Economy</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="budgetTier" value="Moderate" checked />
+                    <span>Moderate</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="budgetTier" value="Premium" />
+                    <span>Premium</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="budgetTier" value="Custom" />
+                    <span>Custom (₹)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group hidden" id="customBudgetGroup">
+                <label for="customBudget">Custom Total Budget (₹ INR) <span class="req">*</span></label>
+                <input type="number" id="customBudget" name="customBudget" min="2000" max="500000" step="500" placeholder="e.g., 25000" />
+                <small class="field-hint">Total estimated budget for all travellers combined.</small>
+              </div>
+            </div>
+
+            <hr class="form-divider" />
+
+            <div class="form-section-title">
+              <span class="step-pill">3</span>
+              <h3>Interests, Food &amp; Accessibility</h3>
+            </div>
+
+            <div class="form-group">
+              <label>Travel Interests <span class="opt">(Select one or more)</span></label>
+              <div class="checkbox-pills" id="interestsGroup">
+                <label class="pill-option">
+                  <input type="checkbox" name="interests" value="Adventure" />
+                  <span>🏔️ Adventure</span>
+                </label>
+                <label class="pill-option">
+                  <input type="checkbox" name="interests" value="Food" checked />
+                  <span>🍛 Food</span>
+                </label>
+                <label class="pill-option">
+                  <input type="checkbox" name="interests" value="History" checked />
+                  <span>🏛️ History</span>
+                </label>
+                <label class="pill-option">
+                  <input type="checkbox" name="interests" value="Nature" />
+                  <span>🌿 Nature</span>
+                </label>
+                <label class="pill-option">
+                  <input type="checkbox" name="interests" value="Shopping" />
+                  <span>🛍️ Shopping</span>
+                </label>
+                <label class="pill-option">
+                  <input type="checkbox" name="interests" value="Culture" checked />
+                  <span>🎭 Culture</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid-2">
+              <div class="form-group">
+                <label for="foodPreference">Food Preferences</label>
+                <select id="foodPreference" name="foodPreference">
+                  <option value="Balanced Local &amp; Veg/Non-Veg">Balanced Local Cuisine (Veg &amp; Non-Veg)</option>
+                  <option value="Pure Vegetarian" selected>Pure Vegetarian</option>
+                  <option value="Jain">Jain (No Onion / Garlic)</option>
+                  <option value="Vegan">Vegan / Plant-Based</option>
+                  <option value="Street Food Explorer">Street Food &amp; Heritage Eateries</option>
+                  <option value="Mild &amp; Family-Friendly">Mild &amp; Family / Kid-Friendly</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="accessibilityReq">Accessibility Requirements</label>
+                <select id="accessibilityReq" name="accessibilityReq">
+                  <option value="None" selected>No Special Accessibility Needs</option>
+                  <option value="Wheelchair Accessible">Wheelchair-Accessible Stations &amp; Ramps</option>
+                  <option value="Minimal Walking">Minimal Walking / Low-Stair Pace</option>
+                  <option value="Senior Citizen Comfort">Senior-Friendly Relaxed Schedule</option>
+                  <option value="Elevator &amp; Ground Floor">Elevator &amp; Ground-Floor Access Priority</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="formErrorBox" class="form-error hidden" role="alert"></div>
+
+            <div class="form-actions">
+              <button type="button" id="resetFormBtn" class="btn btn-ghost">
+                Reset Preferences
+              </button>
+              <button type="submit" id="generateBtn" class="btn btn-primary btn-lg">
+                Generate AI Itinerary
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v3m0 12v3M3 12h3m12 0h3m-3.6-6.4-2.1 2.1M7.7 16.3l-2.1 2.1m0-12.8 2.1 2.1m8.6 8.6 2.1 2.1" />
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Loading Animation State -->
+          <div id="loadingOverlay" class="loading-card card hidden" aria-live="polite">
+            <div class="train-loader">
+              <div class="track-line"></div>
+              <div class="moving-train">🚆</div>
+            </div>
+            <h3>Generating Your Smart Rail Itinerary...</h3>
+            <p id="loadingStepText">Validating rail corridor &amp; approximate travel duration...</p>
+            <div class="progress-bar-wrap">
+              <div class="progress-bar-fill" id="loadingProgressBar"></div>
+            </div>
+          </div>
+
+          <!-- Generated Itinerary Output -->
+          <section id="itineraryOutput" class="itinerary-output hidden" aria-live="polite">
+            <div class="itinerary-toolbar card">
+              <div class="toolbar-info">
+                <span class="demo-tag">Structured Demo Itinerary &bull; Estimated Plan</span>
+                <h3 id="itineraryHeadline">Your Personalised RailWise Itinerary</h3>
+                <p id="itinerarySubline"></p>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" id="regenerateBtn" class="btn btn-secondary">
+                  🔄 Regenerate Itinerary
+                </button>
+                <button type="button" id="modifyPrefBtn" class="btn btn-outline">
+                  ✏️ Edit Travel Preferences
+                </button>
+                <button type="button" id="downloadPdfBtn" class="btn btn-primary">
+                  📄 Download Itinerary as PDF
+                </button>
+                <button type="button" id="startNewTripBtn" class="btn btn-ghost">
+                  ✨ Start a New Trip
+                </button>
+              </div>
+            </div>
+
+            <!-- Train Journey Info + Total Budget Summary -->
+            <div class="itinerary-summary-grid">
+              <article class="card summary-card rail-summary-card">
+                <div class="card-badge-row">
+                  <span class="info-badge">Suggested Rail Journey</span>
+                  <span class="unverified-badge">Verify on IRCTC / NTES</span>
+                </div>
+                <div id="railJourneyDetails"></div>
+              </article>
+
+              <article class="card summary-card budget-summary-card">
+                <div class="card-badge-row">
+                  <span class="info-badge">Estimated Trip Budget</span>
+                  <span id="budgetFitBadge" class="fit-badge">Within Target</span>
+                </div>
+                <div id="budgetBreakdownDetails"></div>
+              </article>
+            </div>
+
+            <!-- Live Feasibility Checks Report -->
+            <article class="card feasibility-report-card">
+              <h3>Quality &amp; Feasibility Check Report</h3>
+              <div id="feasibilityReportList" class="feasibility-report-grid"></div>
+            </article>
+
+            <!-- Day-wise Itinerary Container -->
+            <div id="dayWiseContainer" class="daywise-list"></div>
+
+            <!-- Official Verification Disclaimer -->
+            <div class="disclaimer-banner" role="note">
+              <strong>⚠️ Important Verification Notice:</strong>
+              RailWise AI does not invent live train numbers, exact departure/arrival timetables, seat availability, or dynamic IRCTC ticket prices. All costs and durations shown above are <strong>estimated planning ranges</strong> for demonstration. Please verify live schedules and book tickets exclusively through official sources such as <a href="https://www.irctc.co.in/" target="_blank" rel="noopener noreferrer">IRCTC</a> or <a href="https://enquiry.indianrail.gov.in/" target="_blank" rel="noopener noreferrer">Indian Railways NTES</a>.
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Destinations Section -->
+    <section id="explore" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Explore Destinations</span>
+          <h2>Popular Indian Rail Destinations</h2>
+          <p>
+            Discover iconic railway-connected destinations across India. Click <strong>Explore</strong> on any city to view attraction highlights, station access, and plan your journey.
+          </p>
+        </div>
+
+        <div id="destinationsGrid" class="destinations-grid">
+          <!-- Populated cleanly via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us & Travel Safety Section -->
+    <section id="about" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">About Us</span>
+          <h2>Practical Railway Travel Planning for India</h2>
+          <p>
+            Built to make Indian railway journeys easier to plan, budget, and personalise — with built-in quality checks and transparent travel estimates.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card card">
+            <span class="eyebrow">Our Mission</span>
+            <h3>Why RailWise AI?</h3>
+            <p class="about-lead">
+              <strong>Smart, Realistic &amp; Inclusive Rail Journeys</strong>
+            </p>
+            <p>
+              Planning a train trip across India involves balancing long rail corridors, train class comfort, travel dates, budget limits, dietary preferences, and accessibility needs. RailWise AI brings these preferences together in one clear, day-wise planner.
+            </p>
+            <p>
+              To protect privacy and work reliably without paid subscriptions or exposed API keys, this interactive web application runs a transparent structured itinerary-generation demonstration right in your browser.
+            </p>
+          </div>
+
+          <div class="about-card card">
+            <span class="eyebrow">Quality &amp; Safety</span>
+            <h3>How We Keep Recommendations Reliable</h3>
+            <ul class="about-list">
+              <li>
+                <strong>No Invented Train Data:</strong> Never fabricates train numbers, live departure/arrival timetables, seat availability, or dynamic IRCTC ticket prices.
+              </li>
+              <li>
+                <strong>Date &amp; Schedule Checks:</strong> Matches corridor travel times to your selected dates so sightseeing days stay realistic and unhurried.
+              </li>
+              <li>
+                <strong>Opening-Hour &amp; Closure Awareness:</strong> Checks known weekly monument closures against your calendar dates and flags unverified local hours.
+              </li>
+              <li>
+                <strong>Budget Consistency:</strong> Clearly separates estimated planning ranges from confirmed prices and checks activity fit against your budget.
+              </li>
+              <li>
+                <strong>Official Verification First:</strong> Directs travellers to <a href="https://www.irctc.co.in/" target="_blank" rel="noopener noreferrer" style="color:var(--blue-600);text-decoration:underline;">IRCTC</a> and <a href="https://enquiry.indianrail.gov.in/" target="_blank" rel="noopener noreferrer" style="color:var(--blue-600);text-decoration:underline;">Indian Railways NTES</a> before booking.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="disclaimer-banner compact" role="note">
+          <strong>Disclaimer:</strong> All itineraries, travel durations, attraction timings, and cost figures generated by RailWise AI are <strong>planning estimates for demonstration only</strong> and must be verified with official Indian Railways / IRCTC sources and local tourism portals before making travel bookings.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Destination Explore Modal -->
+  <div id="destinationModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close destination details">&times;</button>
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="" />
+        <span id="modalRegionBadge" class="modal-region-badge"></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription" class="modal-desc"></p>
+        <div class="modal-meta-grid">
+          <div class="modal-meta-box">
+            <strong>Nearest Major Railhead</strong>
+            <span id="modalStation"></span>
+          </div>
+          <div class="modal-meta-box">
+            <strong>Best Time to Visit</strong>
+            <span id="modalBestTime"></span>
+          </div>
+        </div>
+        <div class="modal-highlights">
+          <strong>Top Attractions &amp; Experiences</strong>
+          <ul id="modalHighlightsList"></ul>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="modalCloseSecondary" class="btn btn-ghost">Close</button>
+          <button type="button" id="modalPlanTripBtn" class="btn btn-primary">Plan Trip to This Destination</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <strong>RailWise AI</strong> &mdash; Smart Travel Planner
+        </div>
+        <p class="footer-text">
+          Personalised Indian railway trip planning assistant. Built with clean web technologies for realistic, budget-aware, and accessible journeys across India.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#home">Home</a>
+        <a href="#planner">Plan Your Trip</a>
+        <a href="#explore">Explore Destinations</a>
+        <a href="#about">About Us</a>
+      </div>
+      <div class="footer-links">
+        <h4>Official Rail Verification</h4>
+        <a href="https://www.irctc.co.in/" target="_blank" rel="noopener noreferrer">IRCTC Official Portal</a>
+        <a href="https://enquiry.indianrail.gov.in/" target="_blank" rel="noopener noreferrer">Indian Railways NTES</a>
+        <a href="https://www.indianrail.gov.in/" target="_blank" rel="noopener noreferrer">Indian Railways Enquiry</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 RailWise AI &bull; Smart Travel Planner (Demo planning estimates only — always verify live schedules &amp; fares on official railway portals).</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/pdfExport.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
